@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://herdian001.github.io/lean-solo-stack/sitemap.xml
